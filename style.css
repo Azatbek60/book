@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 95vh;
+    background: linear-gradient(135DEG, #3FA9D8, #6B6BB5, #4A3F9E);
+}
+
+.challange {
+    margin-top: 20px;
+
+}
+
+.center {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    padding-top: 20px;
+    padding: 20px;
+}
+
+.one {
+    width: 80px;
+    height: 30px;
+    background-color: rgb(252, 254, 255);
+    margin-left: 17px;
+    transform: rotateZ(-45deg);
+    margin-bottom: -75px;
+    border-radius: 5px;
+    margin-top: 30px;
+    box-shadow: -2px 0 6px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+
+}
+
+.divg {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.one1 {
+    z-index: 4;
+    width: 50px;
+    height: 150px;
+    background-color: white;
+    margin-left: 70px;
+    border-radius: 10px;
+    box-shadow: -2px 0 6px rgba(0, 0, 0, 0.329);
+
+}
+
+.zero,
+.zero2 {
+    height: 150px;
+    width: 190px;
+    border: 31px solid white;
+    border-radius: 50%;
+    z-index: 3;
+    box-shadow: -2px 0 6px rgba(0, 0, 0, 0.329);
+}
+
+.zero2 {
+    z-index: 2;
+    margin-left: -20px;
+}
+
+.zero {
+    margin-left: -10px;
+}
+
+.onehundred span {
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.days {
+    color: white;
+    font-size: 135px;
+    line-height: 60px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 10px 0 0 70px;
+    transform: scaleY(0.9);
+}
+
+.span-challange {
+    color: white;
+    font-size: 40px;
+    line-height: 30px;
+    font-weight: 500;
+    margin-left: 60px;
+    transform: scaleY(0.9);
+    word-spacing: -10px;
+    text-transform: uppercase;
+}
+
+
+.challagne2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    cursor: pointer;
+}
+
+.challagne2 div {
+    width: 40px;
+    height: 2px;
+    margin: 0px 0px 5px 10px;
+    background-color: white;
+    transition: transform 0.4s ease;
+
+}
+
+.challagne2.active div {
+    transition: 0.5s;
+}
+
+.challagne2.active div:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.challagne2.active div:nth-child(2) {
+
+    opacity: 0;
+}
+
+.challagne2.active div:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.cube {
+    width: 10px;
+    height: 10px;
+    background-color: aqua;
+    border-radius: 50%;
+    transform-style: preserve-3d;
+    position: relative;
+    transition: 10s;
+    margin-left: 200px;
+    top: -190px;
+}
+
+.cube:hover {
+    transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+}
+
+.front {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    transform: translateX(-50%) translateY(-50%) translateZ(100px);
+    opacity: .4;
+    position: absolute;
+    border: 2px solid black;
+}
+
+.back {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    transform: translateX(-50%) translateY(-50%) translateZ(-100px);
+    opacity: .4;
+    position: absolute;
+    border: 2px solid black;
+}
+
+.left {
+    width: 200px;
+    height: 200px;
+    background-color: chartreuse;
+    position: absolute;
+    opacity: .4;
+    border: 2px solid black;
+    transform: translateX(-200px) translateY(-100px) rotateY(90deg);
+}
+
+.rigth {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(255, 16, 16);
+    position: absolute;
+    opacity: .4;
+    border: 2px solid black;
+    transform: translateX(0px) translateY(-100px) rotateY(90deg);
+}
+
+.top {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(255, 16, 16);
+    position: absolute;
+    opacity: .4;
+    border: 2px solid black;
+    transform: translateX(-100px) translateY(-200px) rotateX(90deg);
+}
+
+.bottom {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(17, 14, 17);
+    position: absolute;
+    opacity: .4;
+    border: 2px solid black;
+    transform: translateX(-100px) translateY(0px) rotateX(90deg);
+}
